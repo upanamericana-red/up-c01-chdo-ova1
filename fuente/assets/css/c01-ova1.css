@@ -13,3 +13,8 @@
 .ova-screen .ova-figura--plana > .ova-figura__leyenda { font-style: normal; }
 /* Botón «Anterior» de la barra de arriba (anterior.js): en computador y celular, más discreto que el de avanzar */
 .ova-topbar .ova-topbar__actions .ova-iconbtn.up-anterior { display: grid !important; }
+
+/* Pasos con imagen (temas 1 y 2): el título del paso se repite en el panel solo en celular,
+   donde el componente oculta el rótulo de los botones. */
+.ova-tabs.ova-tabs--pasos .ova-tabs__panel h4.c01-paso-titulo { display: none; }
+@media (max-width: 720px) { .ova-tabs.ova-tabs--pasos .ova-tabs__panel h4.c01-paso-titulo { display: block; } }
