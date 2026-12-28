@@ -1,0 +1,15 @@
+/* Ajustes exclusivos de C1 · OVA 1. El motor y la piel de Panamericana no se tocan. */
+/* Los tres resultados de aprendizaje, separados entre sí */
+.ova-screen .ova-campo > p + p { margin-top: 14px; }
+/* El contador «0 / 6» no se parte en dos líneas en el celular */
+.ova-checklist__count { flex: none; white-space: nowrap; }
+.ova-checklist__item:focus-visible { outline: 2px solid var(--c-acento); outline-offset: 4px; }
+.ova-screen .up-apertura .up-rotulo { margin-top: 0; }
+/* La figura ampliada en el celular, a un tamaño en que se lee su letra */
+.ova-ampliada__lienzo img[src*="_fig_"] { width: 2000px; }
+/* Las direcciones largas de las referencias se parten en el celular en lugar de ensanchar la página */
+.up-referencias p { overflow-wrap: anywhere; }
+/* Leyenda de las figuras: cursiva solo donde el Word la trae */
+.ova-screen .ova-figura--plana > .ova-figura__leyenda { font-style: normal; }
+/* Botón «Anterior» de la barra de arriba (anterior.js): en computador y celular, más discreto que el de avanzar */
+.ova-topbar .ova-topbar__actions .ova-iconbtn.up-anterior { display: grid !important; }
