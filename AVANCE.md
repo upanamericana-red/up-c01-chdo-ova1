@@ -1,4 +1,4 @@
-# Avance · Del comportamiento individual a la dinámica de los equipos · 2026-12-27
+# Avance · Del comportamiento individual a la dinámica de los equipos · 2026-12-28
 
 Esta entrega es un avance: lo que sigue está detenido y llega en una entrega siguiente.
 

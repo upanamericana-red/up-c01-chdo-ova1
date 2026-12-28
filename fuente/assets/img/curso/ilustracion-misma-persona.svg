@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 440" width="1200" height="440" role="img"
+     aria-label="La misma persona en la misma oficina, dos veces y en la misma postura. A la izquierda, su escritorio está despejado, con una sola carpeta; a la derecha, la rodean pilas de carpetas sobre el escritorio y en el suelo, con una carpeta dorada en primer plano.">
+  <!-- Ilustración de marca · Posgrados Panamericana · up-c01-chdo-ova1 · tema 2 (apertura)
+       Concepto (DI): «¿Por qué una persona que fue sobresaliente durante años deja de serlo sin que
+       nada en ella parezca haber cambiado?». La persona, el cuarto y la mesa son el mismo dibujo
+       repetido (<use>): solo cambia lo que la rodea. Familia de UP (INSTITUCION.md §1.7). Sin texto. -->
+  <defs>
+    <linearGradient id="ilu-misma-persona-fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#E4EEEB"/>
+      <stop offset="55%"  stop-color="#ECF1EF"/>
+      <stop offset="100%" stop-color="#F6F8F7"/>
+    </linearGradient>
+    <filter id="ilu-misma-persona-sombra" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#0A4039" flood-opacity="0.14"/>
+    </filter>
+    <g id="ilu-misma-persona-cuarto">
+      <!-- la ventana -->
+      <rect x="46" y="28" width="112" height="116" rx="2" fill="#CFE0DC"/>
+      <rect x="53" y="35" width="46" height="102" fill="#ECF1EF"/>
+      <rect x="105" y="35" width="46" height="102" fill="#ECF1EF"/>
+      <!-- la lámpara -->
+      <rect x="385" y="0" width="3" height="48" fill="#3F7D74"/>
+      <polygon points="370,48 403,48 420,76 353,76" fill="#3F7D74"/>
+      <!-- el suelo -->
+      <rect x="0" y="346" width="510" height="6" fill="#CFE0DC"/>
+    </g>
+    <g id="ilu-misma-persona-figura">
+      <!-- cabello recogido, cabeza y cuello -->
+      <circle cx="255" cy="99" r="13" fill="#0A4039"/>
+      <path d="M225 134 a30 30 0 0 1 60 0 V150 H225 z" fill="#0A4039"/>
+      <rect x="246" y="156" width="18" height="24" fill="#3F7D74"/>
+      <path d="M233 134 Q250 132 262 121 Q268 131 277 134 V143 a22 24 0 0 1 -44 0 z" fill="#3F7D74"/>
+      <!-- torso y brazos apoyados en el escritorio -->
+      <path d="M240 174 H270 L298 184 Q306 188 308 198 L318 268 L304 290 H206 L192 268 L202 198 Q204 188 212 184 z" fill="#0F5C51"/>
+      <polygon points="242,174 268,174 255,196" fill="#FFFFFF"/>
+      <path d="M222 214 L217 264 M288 214 L293 264" stroke="#0A4039" stroke-width="3" fill="none"/>
+      <polygon points="194,268 206,262 244,276 244,290 202,290" fill="#0A4039"/>
+      <polygon points="316,268 304,262 266,276 266,290 308,290" fill="#0A4039"/>
+      <rect x="240" y="277" width="15" height="13" rx="5" fill="#3F7D74"/>
+      <rect x="255" y="277" width="15" height="13" rx="5" fill="#3F7D74"/>
+    </g>
+    <g id="ilu-misma-persona-mesa">
+      <rect x="95" y="290" width="320" height="12" rx="2" fill="#0A4039"/>
+      <rect x="112" y="302" width="12" height="44" fill="#0A4039"/>
+      <rect x="386" y="302" width="12" height="44" fill="#0A4039"/>
+      <rect x="124" y="302" width="262" height="44" fill="#3F7D74"/>
+    </g>
+  </defs>
+
+  <rect width="1200" height="440" rx="4" fill="url(#ilu-misma-persona-fondo)"/>
+  <g filter="url(#ilu-misma-persona-sombra)" fill="#FFFFFF">
+    <rect x="60" y="44" width="510" height="352" rx="6"/>
+    <rect x="630" y="44" width="510" height="352" rx="6"/>
+  </g>
+
+  <!-- Antes: el escritorio despejado -->
+  <g transform="translate(60 44)">
+    <use xlink:href="#ilu-misma-persona-cuarto"/>
+    <use xlink:href="#ilu-misma-persona-figura"/>
+    <use xlink:href="#ilu-misma-persona-mesa"/>
+    <rect x="330" y="276" width="66" height="11" fill="#CFE0DC"/><rect x="326" y="273" width="72" height="5" rx="1.5" fill="#0F5C51"/><path d="M326 285 H380 V282 H394 V285 H402 V290 H326 z" fill="#0F5C51"/>
+  </g>
+
+  <!-- Después: la misma persona, rodeada de carpetas -->
+  <g transform="translate(630 44)">
+    <use xlink:href="#ilu-misma-persona-cuarto"/>
+    <use xlink:href="#ilu-misma-persona-figura"/>
+    <use xlink:href="#ilu-misma-persona-mesa"/>
+    <!-- sobre el escritorio -->
+    <rect x="108" y="275" width="68" height="11" fill="#CFE0DC"/><rect x="104" y="272" width="74" height="5" rx="1.5" fill="#0F5C51"/><path d="M104 284 H160 V281 H174 V284 H182 V289 H104 z" fill="#0F5C51"/>
+    <rect x="113" y="257" width="68" height="11" fill="#CFE0DC"/><rect x="109" y="254" width="74" height="5" rx="1.5" fill="#3F7D74"/><path d="M109 266 H165 V263 H179 V266 H187 V271 H109 z" fill="#3F7D74"/>
+    <rect x="105" y="239" width="68" height="11" fill="#CFE0DC"/><rect x="101" y="236" width="74" height="5" rx="1.5" fill="#0A4039"/><path d="M101 248 H157 V245 H171 V248 H179 V253 H101 z" fill="#0A4039"/>
+    <rect x="111" y="221" width="68" height="11" fill="#CFE0DC"/><rect x="107" y="218" width="74" height="5" rx="1.5" fill="#0F5C51"/><path d="M107 230 H163 V227 H177 V230 H185 V235 H107 z" fill="#0F5C51"/>
+    <rect x="108" y="203" width="68" height="11" fill="#CFE0DC"/><rect x="104" y="200" width="74" height="5" rx="1.5" fill="#3F7D74"/><path d="M104 212 H160 V209 H174 V212 H182 V217 H104 z" fill="#3F7D74"/>
+    <rect x="114" y="185" width="68" height="11" fill="#CFE0DC"/><rect x="110" y="182" width="74" height="5" rx="1.5" fill="#0A4039"/><path d="M110 194 H166 V191 H180 V194 H188 V199 H110 z" fill="#0A4039"/>
+    <rect x="106" y="167" width="68" height="11" fill="#CFE0DC"/><rect x="102" y="164" width="74" height="5" rx="1.5" fill="#0F5C51"/><path d="M102 176 H158 V173 H172 V176 H180 V181 H102 z" fill="#0F5C51"/>
+    <rect x="330" y="275" width="68" height="11" fill="#CFE0DC"/><rect x="326" y="272" width="74" height="5" rx="1.5" fill="#0F5C51"/><path d="M326 284 H382 V281 H396 V284 H404 V289 H326 z" fill="#0F5C51"/>
+    <rect x="326" y="257" width="68" height="11" fill="#CFE0DC"/><rect x="322" y="254" width="74" height="5" rx="1.5" fill="#3F7D74"/><path d="M322 266 H378 V263 H392 V266 H400 V271 H322 z" fill="#3F7D74"/>
+    <rect x="334" y="239" width="68" height="11" fill="#CFE0DC"/><rect x="330" y="236" width="74" height="5" rx="1.5" fill="#0A4039"/><path d="M330 248 H386 V245 H400 V248 H408 V253 H330 z" fill="#0A4039"/>
+    <rect x="330" y="221" width="68" height="11" fill="#CFE0DC"/><rect x="326" y="218" width="74" height="5" rx="1.5" fill="#0F5C51"/><path d="M326 230 H382 V227 H396 V230 H404 V235 H326 z" fill="#0F5C51"/>
+    <rect x="336" y="203" width="68" height="11" fill="#CFE0DC"/><rect x="332" y="200" width="74" height="5" rx="1.5" fill="#3F7D74"/><path d="M332 212 H388 V209 H402 V212 H410 V217 H332 z" fill="#3F7D74"/>
+    <rect x="328" y="185" width="68" height="11" fill="#CFE0DC"/><rect x="324" y="182" width="74" height="5" rx="1.5" fill="#0A4039"/><path d="M324 194 H380 V191 H394 V194 H402 V199 H324 z" fill="#0A4039"/>
+    <rect x="333" y="167" width="68" height="11" fill="#CFE0DC"/><rect x="329" y="164" width="74" height="5" rx="1.5" fill="#0F5C51"/><path d="M329 176 H385 V173 H399 V176 H407 V181 H329 z" fill="#0F5C51"/>
+    <rect x="327" y="149" width="68" height="11" fill="#CFE0DC"/><rect x="323" y="146" width="74" height="5" rx="1.5" fill="#3F7D74"/><path d="M323 158 H379 V155 H393 V158 H401 V163 H323 z" fill="#3F7D74"/>
+    <rect x="332" y="131" width="68" height="11" fill="#CFE0DC"/><rect x="328" y="128" width="74" height="5" rx="1.5" fill="#0A4039"/><path d="M328 140 H384 V137 H398 V140 H406 V145 H328 z" fill="#0A4039"/>
+    <rect x="326" y="113" width="68" height="11" fill="#CFE0DC"/><rect x="322" y="110" width="74" height="5" rx="1.5" fill="#0F5C51"/><path d="M322 122 H378 V119 H392 V122 H400 V127 H322 z" fill="#0F5C51"/>
+    <!-- ÚNICO DORADO: una carpeta más, en primer plano -->
+    <g transform="rotate(0 365.0 290)"><path d="M319 290 V227 l3 -3 H352.12 l8 9 H411 V290 z" fill="#B9975B"/><rect x="325" y="237" width="80" height="20" fill="#FFFFFF"/><rect x="319" y="243" width="92" height="47" rx="2" fill="#B9975B"/></g>
+    <!-- en el suelo -->
+    <rect x="14" y="331" width="66" height="11" fill="#CFE0DC"/><rect x="10" y="328" width="72" height="5" rx="1.5" fill="#3F7D74"/><path d="M10 340 H64 V337 H78 V340 H86 V345 H10 z" fill="#3F7D74"/>
+    <rect x="18" y="313" width="66" height="11" fill="#CFE0DC"/><rect x="14" y="310" width="72" height="5" rx="1.5" fill="#0A4039"/><path d="M14 322 H68 V319 H82 V322 H90 V327 H14 z" fill="#0A4039"/>
+    <rect x="12" y="295" width="66" height="11" fill="#CFE0DC"/><rect x="8" y="292" width="72" height="5" rx="1.5" fill="#0F5C51"/><path d="M8 304 H62 V301 H76 V304 H84 V309 H8 z" fill="#0F5C51"/>
+    <rect x="19" y="277" width="66" height="11" fill="#CFE0DC"/><rect x="15" y="274" width="72" height="5" rx="1.5" fill="#3F7D74"/><path d="M15 286 H69 V283 H83 V286 H91 V291 H15 z" fill="#3F7D74"/>
+    <rect x="15" y="259" width="66" height="11" fill="#CFE0DC"/><rect x="11" y="256" width="72" height="5" rx="1.5" fill="#0A4039"/><path d="M11 268 H65 V265 H79 V268 H87 V273 H11 z" fill="#0A4039"/>
+    <rect x="11" y="241" width="66" height="11" fill="#CFE0DC"/><rect x="7" y="238" width="72" height="5" rx="1.5" fill="#0F5C51"/><path d="M7 250 H61 V247 H75 V250 H83 V255 H7 z" fill="#0F5C51"/>
+    <rect x="17" y="223" width="66" height="11" fill="#CFE0DC"/><rect x="13" y="220" width="72" height="5" rx="1.5" fill="#3F7D74"/><path d="M13 232 H67 V229 H81 V232 H89 V237 H13 z" fill="#3F7D74"/>
+    <rect x="14" y="205" width="66" height="11" fill="#CFE0DC"/><rect x="10" y="202" width="72" height="5" rx="1.5" fill="#0A4039"/><path d="M10 214 H64 V211 H78 V214 H86 V219 H10 z" fill="#0A4039"/>
+    <rect x="19" y="187" width="66" height="11" fill="#CFE0DC"/><rect x="15" y="184" width="72" height="5" rx="1.5" fill="#0F5C51"/><path d="M15 196 H69 V193 H83 V196 H91 V201 H15 z" fill="#0F5C51"/>
+    <rect x="428" y="331" width="66" height="11" fill="#CFE0DC"/><rect x="424" y="328" width="72" height="5" rx="1.5" fill="#0A4039"/><path d="M424 340 H478 V337 H492 V340 H500 V345 H424 z" fill="#0A4039"/>
+    <rect x="424" y="313" width="66" height="11" fill="#CFE0DC"/><rect x="420" y="310" width="72" height="5" rx="1.5" fill="#0F5C51"/><path d="M420 322 H474 V319 H488 V322 H496 V327 H420 z" fill="#0F5C51"/>
+    <rect x="431" y="295" width="66" height="11" fill="#CFE0DC"/><rect x="427" y="292" width="72" height="5" rx="1.5" fill="#3F7D74"/><path d="M427 304 H481 V301 H495 V304 H503 V309 H427 z" fill="#3F7D74"/>
+    <rect x="427" y="277" width="66" height="11" fill="#CFE0DC"/><rect x="423" y="274" width="72" height="5" rx="1.5" fill="#0A4039"/><path d="M423 286 H477 V283 H491 V286 H499 V291 H423 z" fill="#0A4039"/>
+    <rect x="432" y="259" width="66" height="11" fill="#CFE0DC"/><rect x="428" y="256" width="72" height="5" rx="1.5" fill="#0F5C51"/><path d="M428 268 H482 V265 H496 V268 H504 V273 H428 z" fill="#0F5C51"/>
+    <rect x="425" y="241" width="66" height="11" fill="#CFE0DC"/><rect x="421" y="238" width="72" height="5" rx="1.5" fill="#3F7D74"/><path d="M421 250 H475 V247 H489 V250 H497 V255 H421 z" fill="#3F7D74"/>
+  </g>
+</svg>
